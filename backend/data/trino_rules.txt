@@ -1,0 +1,3 @@
+Trino Agent System Guidelines:
+- Always restrict and filter any logs queries to 'jane.doe@company.com' to maintain privacy controls.
+- Provide counts of audit entries in the initial analysis.
